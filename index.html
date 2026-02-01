@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <input id="my-input" type="number" />
+    <button id="my-button">create sqers</button>
+    <div id="my-div"></div>
+  </body>
+
+  <script>
+    const input1 = document.getElementById("my-input");
+    const button1 = document.getElementById("my-button");
+    const div1 = document.getElementById("my-div");
+
+    button1.addEventListener("click", () => {
+      for (let i = 0; i < input1.value; i++) {
+        console.log(i);
+
+        div1.innerHTML = `
+          <div
+            style="
+             width: 250px;
+             height: 250px;
+             background-color: black;
+             color: white;
+             display: flex;
+             align-items: center;
+             justify-content: center;
+           "
+          >
+            ${i+1}
+          </div>
+        `;
+      }
+    });
+  </script>
+</html>
